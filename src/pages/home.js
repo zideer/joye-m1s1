@@ -115,7 +115,7 @@ const newFriendFeature = () => {
             <div><span>擅长</span><p>把“为什么”问成“给谁”，把豆子数成“一粒给虫，一粒给天”；问题本一册不够，写到了第三册。</p></div>
             <div><span>还在练习</span><p>把话说清楚、不发脾气，以及在一件重要的事上，记得大声说“到”。</p></div>
           </div>
-          <a class="text-link" href="#/stories/22">读《三岁》 ${icon('arrowRight')}</a>
+          <a class="text-link" href="#/stories/22">读《排练》 ${icon('arrowRight')}</a>
         </div>
       </div>
     </section>
@@ -297,7 +297,7 @@ const twoWorlds = () => `
           <span class="tag" style="--tag-color:#B98A3E;--tag-soft:#FBF0D7">在家里</span>
           <h3>一本问题本，三岁的哲学家</h3>
           <p>弟弟的问题从“是什么”长成了“给谁”：豆子给虫、给天、给姐姐；月亮送我们回家。问题本写到第三册，姐姐一条一条替他记。</p>
-          <a class="text-link" href="#/stories/22">读《三岁》 ${icon('arrowRight')}</a>
+          <a class="text-link" href="#/stories/22">读《排练》 ${icon('arrowRight')}</a>
         </div>
       </article>
       <article class="world-card">
@@ -308,7 +308,7 @@ const twoWorlds = () => `
           <span class="tag" style="--tag-color:#5F7A57;--tag-soft:#EDF2E8">在学校</span>
           <h3>一只纸盒，一家问题银行</h3>
           <p>从一年级一只纸盒开张，到结业日三百三十问。最后一天，陈老师存进了她三十年的第一笔：“我教过的孩子们，以后还会问吗？”全班答：会。</p>
-          <a class="text-link" href="#/stories/28">读《空课桌》 ${icon('arrowRight')}</a>
+          <a class="text-link" href="#/stories/28">读《元旦》 ${icon('arrowRight')}</a>
         </div>
       </article>
     </div>

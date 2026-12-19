@@ -4,7 +4,7 @@ export const friends = [
     name: '于佳宜',
     english: 'Joye',
     badge: '主角',
-    age: '12 岁半 — 13 岁',
+    age: '12 岁',
     role: '初一（5）班 · 日记作者 · 语文课代表',
     image: 'images/characters/joye.webp',
     alt: '于佳宜：及肩黑发、别着黄色小星星发卡、穿青禾初中深蓝色校服外套的女孩，抱着新的日记本和一支笔',

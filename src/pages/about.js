@@ -68,7 +68,7 @@ export const aboutPage = {
           <div class="about-hero__text">
             <p class="eyebrow"><span class="eyebrow__line"></span>关于这个系列</p>
             <h1>一个普通女孩，<br />不普通的成长。</h1>
-            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童校园成长故事。这一册翻开新的一页：十二岁半的于佳宜升入青禾初级中学，开始初一上学期的 ${site.storyCount} 篇新日记。九月一日，分班榜贴在校门口——四叶草小队六个人，分进了六间不同的教室。新同桌叫何棠，后桌叫罗一鸣；老队员们散在同一栋楼里，只能在食堂二楼、放学路上和运动会上碰头。这个学期，她要学会的第一件事是：朋友分开了，友情怎么接着长。</p>
+            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童校园成长故事。这一册翻开新的一页：十二岁的于佳宜升入青禾初级中学，开始初一上学期的 ${site.storyCount} 篇新日记。九月一日，分班榜贴在校门口——四叶草小队六个人，分进了六间不同的教室。新同桌叫何棠，后桌叫罗一鸣；老队员们散在同一栋楼里，只能在食堂二楼、放学路上和运动会上碰头。这个学期，她要学会的第一件事是：朋友分开了，友情怎么接着长。</p>
             <div class="about-hero__meta">
               <span>${icon('book')} ${site.semesterCode} · ${site.storyCount} 篇</span>
               <span>${icon('user')} ${site.ageRange}</span>
